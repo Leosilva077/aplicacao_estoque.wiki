@@ -1,6 +1,6 @@
 # 1.Introdução
 ## 1.1 Propósito
- Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Delivery
+ Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento de um aplicativo de gerenciamento de estoque
 ## 1.2 Escopo
 Este projeto tem como finalidade suprir a necessidade do controle de pedidos da Hamburgueria.
 ## 1.3 Visão geral
