@@ -3,7 +3,7 @@ O Projeto é running example da disciplina de Análise e Projeto de Sistemas.
 # Equipe
 | Nome | Responsabilidade | E-mail | Git-hub |
 | ---- | ----------|--------|---------|
-|Neuanny Moraes||||
+|Neuanny Morais||||
 |Carla Nathyely||||
 |Leandro Silva||||
 |João Paulo||||
