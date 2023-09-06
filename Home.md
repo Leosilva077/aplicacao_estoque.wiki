@@ -1,5 +1,5 @@
 # Projeto Aplicação De Estoque
-O Projeto é running example da disciplina de Análise e Projeto de Sistemas.
+O Projeto é running example da disciplina Projeto Integrador.
 # Equipe
 | Nome | Responsabilidade | E-mail | Git-hub |
 | ---- | ----------|--------|---------|
@@ -7,6 +7,6 @@ O Projeto é running example da disciplina de Análise e Projeto de Sistemas.
 |Carla Nathyely||caang.2022119minf07@aluno.ifpi.edu.br |Carla0606|
 |Leandro Silva||caang.2022119minf24@aluno.ifpi.edu.br |Leosilva077|
 |João Paulo||j63842632@gmail.com|JoaoPaulolimasilva|
-|Ieda Terto||caang.2022119minf44@aluno.ifpi.edu.br |Iedaterto12|
+|Ieda Terto||caang.2022119minf44@aluno.ifpi.edu.br |iedaterto12|
 |João Emanuel| Documento de visão| caang.2022119minf20@aluno.ifpi.edu.br |Joao0174|
 
