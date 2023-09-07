@@ -10,10 +10,10 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Caso de uso | Descricão |
 |----|-----|
 | UC01-gerenciar estoque|Gerenciar de forma organizada|
-| UC02-cadastrar produtos|conter mais formas de cadastrar um produto|
-| UC03-Saber o vencimento|informar antes do vencimento|
+| UC02-cadastrar produtos|Conter mais formas de cadastrar um produto|
+| UC03-Saber o vencimento|Informar antes do vencimento|
 | UC04-Quantidade de cadastro|Saber quantidade de um produto para evitar a falta do mesmo|
-| UC05-Visualizar visualizar produtos|Visualizar produtos com suas informações|
+| UC05-Visualizar produtos|Visualizar produtos com suas informações|
 # 3. Visão Lógica
 ## 3.1Classe
 ![image](https://github.com/joao0174/delivere/assets/127891601/6e596375-3017-4cda-9cb6-48d0a17aacb0)
