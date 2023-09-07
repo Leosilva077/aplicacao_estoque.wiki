@@ -1,10 +1,10 @@
 # Histórias de Usuário
 | Identificador | História | Pontuação |
 |-----|-----|-----|
-| US01 |Eu como dono gostaria de ter um aplicativo para gerenciar os pedidos da Hamburgueria |0 |
-| US02 |Eu como atendente gostaria de ter uma interface do aplicativo para anotar todos os pedidos e não esquecer de nenhum cliente |0 |
-| US03 |Eu como cliente gostaria de ter um melhor atendimento e que os pedidos chegassem mais rápido |0 |
-| US04 |Eu como cliente gostaria de dar um feedback do atendimento|0 |
+| US01 |Eu como Administrador gostaria de gerenciar meu estoque de forma simples e rápida |0 |
+| US02 |Eu como Administrador gostaria de ter mais formas de cadastrar produtos  |0 |
+| US03 |Eu como Administrador do estoque gostaria de saber quando o produto estiver perto da sua data de vencimento |0 |
+| US04 |Eu como Administrador gostaria de saber a quantidade de um produto já cadastrados |0 |
 | US05 |Eu como atendente gostaria de poder avaliar os meus clientes |0 |
 | US06 |Eu como dono gostaria de ter uma opção para colocar meus produtos no sistema do aplicativo|0 |
 | US07 |Eu como cliente gostaria de dizer a forma de pagamento dos pedidos|0 |
