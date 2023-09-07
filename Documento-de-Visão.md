@@ -10,4 +10,4 @@ Este documento descreve os detalhes sobre as características do software de ger
 Apesar da disponibilidade de ferramentas digitais alguns estabelecimentos como comércios e restaurantes que ainda possuem uma grande dificuldade para gerenciar seus estoques. Que na grande maioria das vezes é controlado de forma manual ou gera um retrabalho.
 # 3 Visão geral do produto
 ## 4 Perspectiva do Produto
-O sistema irá melhorar a forma de como é feito um pedido e vai oferecer um melhor controle no gerenciamento. Os clientes terão uma área para poder realizar seus pedidos de forma rápida e fácil. Cada cliente através do aplicativo de Delivery poderá realizar pedidos e ver os itens do cardápio e o valor de cada item.
+O sistema irá melhorar a forma de como é gerenciado um estoque e vai oferecer um melhor controle no gerenciamento.  
