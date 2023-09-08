@@ -8,5 +8,5 @@ O Projeto é running example da disciplina Projeto Integrador.
 |Leandro Silva|caang.2022119minf24@aluno.ifpi.edu.br |Leosilva077|
 |João Paulo|j63842632@gmail.com|JoaoPaulolimasilva|
 |Ieda Terto|caang.2022119minf44@aluno.ifpi.edu.br |iedaterto12|
-|João Emanuel| Documento de visão| caang.2022119minf20@aluno.ifpi.edu.br |Joao0174|
+|João Emanuel|caang.2022119minf20@aluno.ifpi.edu.br |Joao0174|
 
