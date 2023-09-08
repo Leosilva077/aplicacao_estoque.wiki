@@ -4,8 +4,7 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 ## 1.2 Escopo
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 # 2. Visão dos Casos de Uso
-![image](https://github.com/joao0174/delivere/assets/127891601/cebae6ae-0e3e-45be-b382-6a7c26eac941)
-
+![image](https://github.com/Leosilva077/aplicacao_estoque/assets/127891601/7d4357d9-0704-4fe4-9585-9fb2e711a603)
 ## 2.1 Descrições de Casos de Uso
 | Caso de uso | Descricão |
 |----|-----|
@@ -14,9 +13,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC03-Saber o vencimento|Informar antes do vencimento|
 | UC04-Quantidade de cadastro|Saber quantidade de um produto para evitar a falta do mesmo|
 | UC05-Visualizar produtos|Visualizar produtos com suas informações|
-# 3. Visão Lógica
-## 3.1Classe
-![image](https://github.com/joao0174/delivere/assets/127891601/6e596375-3017-4cda-9cb6-48d0a17aacb0)
+
 
 
 
