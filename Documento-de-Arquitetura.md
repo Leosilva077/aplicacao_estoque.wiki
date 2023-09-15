@@ -8,7 +8,8 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 2.1 Descrições de Casos de Uso
 | Caso de uso | Descricão |
 |----|-----|
-| UC01-Gerenciar estoque|Gerenciar de forma organizada os alimentos|
+| UC01-Gerenciar estoque|Gerenciar de produto:Definir niveis minimos de estoque que, quando atingidos, acionam a reordenação  de produtos para evitar a 
+ escassez.|
 | UC02-Cadastrar produtos|Cadastrar os produtos inserindo suas informações como lote, quantidade de produtos, data de vencimento etc|
 | UC03-Saber o vencimento|Informar quando estiver perto data de vencimento do produto|
 | UC04-Quantidade de cadastro|Saber a quantidade de cadastro de cada produto para evitar a falta do mesmo |
