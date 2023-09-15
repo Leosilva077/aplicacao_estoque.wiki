@@ -9,10 +9,10 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Caso de uso | Descricão |
 |----|-----|
 | UC01-gerenciar estoque|Gerenciar de forma organizada os alimentos|
-| UC02-cadastrar produtos|Conter mais formas de cadastrar um produto|
-| UC03-Saber o vencimento|Informar quando estiver da data de vencimento do produto|
-| UC04-Quantidade de cadastro|Saber quantidade de cada produto para evitar a falta do mesmo |
-| UC05-Visualizar produtos|Visualizar produtos com suas informações|
+| UC02-cadastrar produtos|Cadastrar os produtos inserindo suas informações como lote, quantidade de produtos, data de vencimento etc|
+| UC03-Saber o vencimento|Informar quando estiver perto data de vencimento do produto|
+| UC04-Quantidade de cadastro|Saber a quantidade de cadastro de cada produto para evitar a falta do mesmo |
+| UC05-Visualizar produtos|Visualizar todos os produtos com suas informações|
 
 
 
