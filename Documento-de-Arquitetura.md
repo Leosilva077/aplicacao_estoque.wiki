@@ -11,7 +11,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC01-gerenciar estoque|Gerenciar de forma organizada|
 | UC02-cadastrar produtos|Conter mais formas de cadastrar um produto|
 | UC03-Saber o vencimento|Informar antes do vencimento|
-| UC04-Quantidade de cadastro|Saber quantidade de um produto para evitar a falta do mesmo|
+| UC04-Quantidade de cadastro|Saber quantidade de um produto para evitar a falta do mesmo |
 | UC05-Visualizar produtos|Visualizar produtos com suas informações|
 
 
