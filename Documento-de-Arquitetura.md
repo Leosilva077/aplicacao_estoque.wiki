@@ -13,6 +13,13 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC03-Saber o vencimento|Informar quando estiver perto data de vencimento do produto|
 | UC04-Quantidade de cadastro|Saber a quantidade de cadastro de cada produto para evitar a falta do mesmo |
 | UC05-Visualizar produtos|Visualizar todos os produtos com suas informações|
+# Visão Lógica
+## 3.1 Classes
+![image](https://github.com/Leosilva077/aplicacao_estoque/assets/127891601/6140d0bb-3a98-45ff-861f-a4cbba948ad2)
+
+
+
+
 
 
 
