@@ -11,7 +11,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |----|-----|
 | UC01-Gerenciar estoque|O gerenciamento de estoque é essencial para garantir a eficiencia operacional, minimizar custos e oferecer um excelente serviço ao cliente.|
 | UC02-Cadastrar produtos|Cadastrar os produtos inserindo suas informações como lote, quantidade de produtos, data de vencimento etc|
-| UC03-Saber o vencimento|Informar quando estiver perto data de vencimento do produto|
+| UC03-Saber o vencimento|Informar quando estiver perto da data de vencimento do produto|
 | UC04-Quantidade de cadastro|Saber a quantidade de cadastro de cada produto para evitar a falta do mesmo |
 | UC05-Visualizar produtos|Visualizar todos os produtos com suas informações|
 # Visão Lógica
