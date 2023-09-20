@@ -4,9 +4,7 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 ## 1.2 Escopo
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 # 2. Visão dos Casos de Uso
-![image](https://github.com/Leosilva077/aplicacao_estoque/assets/127891601/f57dfccb-5bbb-4205-b987-8f2cfd795f7d)
-
-
+![image](https://github.com/Leosilva077/aplicacao_estoque/assets/127891601/dcbb301a-dc6d-435a-8837-7974cc1d1d26)
 ## 2.1 Descrições de Casos de Uso
 | Caso de uso | Descricão |
 |----|-----|
