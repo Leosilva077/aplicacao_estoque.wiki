@@ -16,7 +16,9 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC05-Visualizar produtos|Visualizar todos os produtos com suas informações|
 # Visão Lógica
 ## 3.1 Classes
-![image](https://github.com/Leosilva077/aplicacao_estoque/assets/127891601/6140d0bb-3a98-45ff-861f-a4cbba948ad2)
+![image](https://github.com/Leosilva077/aplicacao_estoque/assets/127891601/722f6b17-09c2-476e-9d96-160b099093db)
+
+
 
 
 
