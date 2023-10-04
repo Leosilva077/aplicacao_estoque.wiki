@@ -5,15 +5,16 @@
 **Funcionalidades do aplicativo**
 
 **Cadastro de Usuário**
-* Os usuários poderão se cadastrar fornecendo algumas informações básicas como nome, e-mail e senha
+* Os usuários poderão se cadastrar fornecendo algumas informações básicas como nome, e-mail e senha.
 
 **Cadastro de Produtos**
-* Os usuários t
+* Os usuários poderão cadastrar seus produtos inserindo informações como código, nome, quantidade, lote, categoria, data de vencimento e descrição.
+* Os usuários também poderão cadastrar os produtos por meio do QrCode.
 
-**Rastreamento Drawer**
-*
+**Baixo Estoque**
+* Os usuários poderão ver quando os produtos estiverem com baixo estoque.
 
-**Baixo Estoque/Produtos a Vencer**
+
 ## 1.3 Visão geral
 Este documento descreve os detalhes sobre as características do software de gerenciamento a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
 # 2. Posição
