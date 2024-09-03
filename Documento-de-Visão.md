@@ -4,21 +4,23 @@
 ## 1.2 Escopo
 **Funcionalidades do aplicativo**
 
-**Cadastro de Usuário**
-* Os usuários poderão se cadastrar fornecendo algumas informações básicas como nome, e-mail e senha.
+**Gestão de Usuário**
+* Modulo responsável por cadastrar, altera e excluir os usuários.
 
-**Cadastro de Produtos**
-* Os usuários poderão cadastrar seus produtos inserindo informações como código, nome, quantidade, lote, categoria, data de vencimento e descrição.
-* Os usuários também poderão cadastrar os produtos por meio do QrCode.
+**Gestão de Produtos**
+* Modulo responsável por cadastrar, altera e excluir os produtos.
 
-**Baixo Estoque**
-* Os usuários poderão ver quando os produtos estiverem com baixo estoque.
+** Gestão de Clientes**
+* Modulo responsável por cadastrar, altera e excluir os clientes.
 
-**Categorias**
+**Gestão de Estoque**
+* Modulo responsável notificação da quantidade de produtos em estoque.
+  
+**Gestão de Categorias**
 * Os usuários poderão visualizar cada produto de acordo com sua categoria.
 
 **O software não terá as seguintes funcionalidades**
-
+*Gestão de relatórios*
 
 ## 1.3 Visão geral
 Este documento descreve os detalhes sobre as características do software de gerenciamento a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
